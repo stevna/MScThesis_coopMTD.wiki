@@ -1,4 +1,4 @@
-As already mentioned, there are three different environments. For each environment there is a runall.sh script. It is important to follow the order, as VM1 will automatically start Bashlite with the runall script and everything else should be ready for it. The script will run **continuously**, so it must be stopped manually. 
+As already mentioned, there are three different environments. For each environment there is a runall.sh script. It is important to follow the order, as VM1 will automatically start Bashlite with the runall script and everything else should be ready for it. Ideally, a few seconds are waited before the runall.sh on the VM1 is started. The script will run **continuously**, so it must be stopped manually. Don't start the runall.sh scripts with _sudo_ as the Deployer Server will be quite slow. The runall.sh script will ask for the _sudo_ password and then automatically start the corresponding scripts with _sudo_.
 
 
 ## Run uncooperative and reactive approach:
@@ -18,6 +18,9 @@ As already mentioned, there are three different environments. For each environme
 
 
 ## Clean everything with the killall.sh:
-After the runall.sh has been stopped, you should run the **killall.sh** in the same folder on every machine as the corresponding runall.sh. This will ensure that each script is properly terminated. 
+After the runall.sh has been stopped, you should run the **killall.sh** in the same folder on every machine as the corresponding runall.sh. This will ensure that each script is properly terminated. This must be run with _sudo_.
+1. Run the following file on the server: /home/NewMain/workspace/server/runAllProActive/killall.sh
+2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllProActive/killall.sh
+3. Run the following file on the VM1: \t /home/MalwareOne/workspace/runAllProActive/killall.sh
 
 
