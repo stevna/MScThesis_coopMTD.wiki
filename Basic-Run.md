@@ -4,23 +4,23 @@ As already mentioned, there are three different environments. For each environme
 ## Run uncooperative and reactive approach:
 1. Run the following file on the server: /home/NewMain/workspace/server/runAllUnCoop/runAll.sh
 2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllUnCoop/runAll.sh
-3. Run the following file on the VM1: \t /home/MalwareOne/workspace/runAllUnCoop/runAll.sh
+3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllUnCoop/runAll.sh
 
 ## Run cooperative and reactive approach:
 1. Run the following file on the server: /home/NewMain/workspace/server/runAllNormal/runAll.sh
 2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllNormaly/runAll.sh
-3. Run the following file on the VM1: \t /home/MalwareOne/workspace/runAllNormaly/runAll.sh
+3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllNormaly/runAll.sh
 
 ## Run cooperative and proactive approach:
 1. Run the following file on the server: /home/NewMain/workspace/server/runAllProActive/runAll.sh
 2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllProActive/runAll.sh
-3. Run the following file on the VM1: \t /home/MalwareOne/workspace/runAllProActive/runAll.sh
+3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllProActive/runAll.sh
 
 
 ## Clean everything with the killall.sh:
-After the runall.sh has been stopped, you should run the **killall.sh** in the same folder on every machine as the corresponding runall.sh. This will ensure that each script is properly terminated. This must be run with _sudo_.
-1. Run the following file on the server: /home/NewMain/workspace/server/runAllProActive/killall.sh
-2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllProActive/killall.sh
-3. Run the following file on the VM1: \t /home/MalwareOne/workspace/runAllProActive/killall.sh
+After the runall.sh has been stopped, you should run the **killall.sh** in the same folder on every machine as the corresponding runall.sh. This will ensure that each script is properly terminated. This must be run with _sudo_. Examples for the cooperative and reactive environment:
+1. Run the following file on the server: /home/NewMain/workspace/server/runAllNormal/killAll.sh
+2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllNormaly/killAll.sh
+3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllNormaly/killAll.sh
 
 
