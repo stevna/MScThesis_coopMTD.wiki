@@ -9,4 +9,4 @@
 [home]: https://github.com/stevna/MScThesis_coopMTD/wiki
 [generalStructure]: https://github.com/stevna/MScThesis_coopMTD/wiki/General-Structure
 [basicRun]: https://github.com/stevna/MScThesis_coopMTD/wiki/Basic-Run
-[specificRun]https://github.com/stevna/MScThesis_coopMTD/wiki/Specific-Run
+[specificRun]: https://github.com/stevna/MScThesis_coopMTD/wiki/Specific-Run
