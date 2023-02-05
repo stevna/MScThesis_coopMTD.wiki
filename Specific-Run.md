@@ -1,4 +1,4 @@
-The following scripts will only start the MTD mechanism. I recommend to use or adapt the _runall.sh_ script if the evaluation scripts should also be run, as they are too many files otherwise.
+The following scripts only start the MTD mechanism. I recommend using or customizing the _runall.sh_ script if you want to run the evaluation scripts as well, otherwise there are too many files.
 
 ## Run uncooperative and reactive approach:
 ### Server
