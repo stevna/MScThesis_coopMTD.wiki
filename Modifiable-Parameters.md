@@ -2,7 +2,9 @@ The outcome of the MTD mechanism as well as the results of the evaluation heavil
 
 
 ## Server Side
-The server includes a Configuration file at _/home/NewMain/workspace/server/MTDDeployerServer/Config.json_. There different parameters for both MTD techniques can be adapted. In the IP address change, the root IP can be chosen (e.g. 192.168.1.) and the three other parameters(_startIPDevices_, _endIPDevices_, _ServerIP_) are only the last octet of the root IP. Thus, if the _startIPDevices_ is 1, the _endIPDevices_ is 90, the range of IP addresses is 192.168.1.1-192.168.1.90.
+The server includes a Configuration file at _/home/NewMain/workspace/server/MTDDeployerServer/Config.json_. There different parameters for both MTD techniques can be adapted. In the IP address change, the root IP can be chosen (e.g. 192.168.1.) and the three other parameters (_startIPDevices_, _endIPDevices_, _ServerIP_) are only the last octet of the root IP. Thus, if the _startIPDevices_ is 1, the _endIPDevices_ is 90, the range of IP addresses is 192.168.1.1-192.168.1.90. This IP range is important for the nmap scan that has two functions. The first is to get an IP address that is currently free in the network and the other is to get all devices in the network that might need a Telnet service port change. 
+
+Regarding the port change, the parameters are 
 
 ## Client Side
 ### Detection time of Bashlite
