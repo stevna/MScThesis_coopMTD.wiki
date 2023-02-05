@@ -13,7 +13,7 @@ This is not a real detection mechanisms, it just triggers the MTD mechanisms a s
 
 In the uncooperative and reactive approach in which the second machine gets also infected, this value also needs to be changed for VM2 in the _/home/MalwareTwo/workspace/monitoring/checkForBashliteAndStartMTD.sh_. There an _if_ statement can be found that checks whether the Bashlite client scripts run for more than 10 seconds and if so, initiates the MTD mechanism. 
 
-##Proactive Approach
+## Proactive Approach
 This is a bit more complex, as there is a random component in the start of Bashlite and the start of the MTD mechanism. These are also the two parameters that can be changed. The start of Bashlite can be changed in _/home/MalwareOne/workspace/runAllProActive/startBashProActive.sh_. There, a random number between 60 and 120 is created, which is the interval with which Bashlite runs. The start of the MTD techniques can be fixed in the _/home/MalwareOne/workspace/runAllProActive/startMTDProactive2.sh_. There, an if statement can be found, where the very first time, Bashlite is executed 20 seconds after the _runall.sh_ is run and after that it is run every 60 seconds. 
 NOTE: These values can be changed, but the creation of a cooperative but proactive approach was not the main goal of this thesis, meaning that the whole setup is not done for that. Changing these parameters might make that this approach is not working correctly anymore. Please refer to the page ... for that. 
 
