@@ -1,5 +1,6 @@
 As already mentioned, there are three different environments. For each environment there is a runall.sh script. This script starts the MTD mechanism as well as all data collection script for the evaluation. If you only want to run the mechanism, please refer to the specific instructions and/or change the _runall.sh_ script correspondingly. 
-It is important to follow the order, as VM1 will automatically start Bashlite with the runall script and everything else should be ready for it. Ideally, a few seconds are waited before the runall.sh on the VM1 is started. The script will run **continuously**, so it must be stopped manually. Don't start the runall.sh scripts with _sudo_ as the Deployer Server will be quite slow. The runall.sh script will ask for the _sudo_ password and then automatically start the corresponding scripts with _sudo_.
+
+It is important to follow the order of the commands, as VM1 will automatically start Bashlite with the runall script and everything else should be ready for it. Ideally, a few seconds are waited before the runall.sh on the VM1 is started. The script will run **continuously**, so it must be stopped manually. Don't start the runall.sh scripts with _sudo_ as the Deployer Server will be quite slow. The runall.sh script will ask for the _sudo_ password and then automatically start the corresponding scripts with _sudo_.
 
 
 ## Run uncooperative and reactive approach:
