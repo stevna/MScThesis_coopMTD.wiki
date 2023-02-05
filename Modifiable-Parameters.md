@@ -16,6 +16,6 @@ In the uncooperative and reactive approach in which the second machine gets also
 
 ### Proactive Approach
 This is a bit more complex, as there is a random component in the start of Bashlite and the start of the MTD mechanism. These are also the two parameters that can be changed. The start of Bashlite can be changed in _/home/MalwareOne/workspace/runAllProActive/startBashProActive.sh_. There, a random number between 60 and 120 is created, which is the interval with which Bashlite runs. The start of the MTD techniques can be fixed in the _/home/MalwareOne/workspace/runAllProActive/startMTDProactive2.sh_. There you will find an if statement that will run Bashlite the first time 20 seconds after _runall.sh_ and every 60 seconds after that. 
-NOTE: These values can be changed, but creating a cooperative but proactive approach was not the main goal of this thesis, so the whole setup is not done for that. Changing these parameters may cause this approach to not work properly. Please refer to the ... page. 
+NOTE: These values can be changed, but creating a cooperative but proactive approach was not the main goal of this thesis, so the whole setup is not done for that. Changing these parameters may cause this approach to not work properly. Please refer to the "Further Ideas" page. 
 
  
