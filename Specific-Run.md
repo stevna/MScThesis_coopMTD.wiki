@@ -7,11 +7,11 @@ The following scripts only start the MTD mechanism. I recommend using or customi
 3. Run the Bashlite Server: sudo /home/NewMain/workspace/server/server 6667 1
 4. Optional: Connect to Bashlite Server with: telnet 192.168.1.10 8888 (can be done from the same machine)
 
-### VM2
+### MalwareTwo
 1. Run the listenToDeployerServer:  python3 /home/MalwareTwo/workspace/monitoring/listenToDeployerServer.py
 2. Run the check for Bashlite: /home/MalwareTwo/workspace/monitoring/checkForBashliteAndStartMTD.sh
 
-### VM1
+### MalwareOne
 1. Run the listenToDeplyoerServer: python3 /home/MalwareOne/workspace/monitoring/listenToDeployerServer.py
 2. Start Bashlite and send to Deployer Client: /home/MalwareOne/workspace/monitoring/startBashAndSendToDepClient.sh
 
@@ -27,11 +27,11 @@ The following scripts only start the MTD mechanism. I recommend using or customi
 3. Run the Bashlite Server: sudo /home/NewMain/workspace/server/server 6667 1
 4. Optional: Connect to Bashlite Server with: telnet 192.168.1.10 8888 (can be done from the same machine)
 
-### VM2
+### MalwareTwo
 1. Run the listenToDeployerServer:  python3 /home/MalwareTwo/workspace/monitoring/listenToDeployerServer.py
 
 
-### VM1
+### MalwareOne
 1. Run the listenToDeployerServer: python3 /home/MalwareOne/workspace/monitoring/listenToDeployerServer.py
 2. Start Bashlite and send to Deployer Client: /home/MalwareOne/workspace/monitoring/startBashAndSendToDepClient.sh
 
@@ -46,11 +46,11 @@ The following scripts only start the MTD mechanism. I recommend using or customi
 3. Run the Bashlite Server: sudo /home/NewMain/workspace/server/server 6667 1
 4. Optional: Connect to Bashlite Server with: telnet 192.168.1.10 8888 (can be done from the same machine)
 
-### VM2
+### MalwareTwo
 1. Run the listenToDeployerServer:  python3 /home/MalwareTwo/workspace/monitoring/listenToDeployerServer.py
 
 
-### VM1
+### MalwareOne
 1. Run the listenToDeployerServer: python3 /home/MalwareOne/workspace/monitoring/listenToDeployerServer.py
 2. Start Bashlite and send to Deployer Client: /home/MalwareOne/workspace/monitoring/startBashAndSendToDepClient.sh
 
