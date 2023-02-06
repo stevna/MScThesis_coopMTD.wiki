@@ -5,24 +5,24 @@ It is important to follow the order of the commands, as VM1 will automatically s
 
 ## Running the uncooperative and reactive approach:
 1. Run the following file on the server: /home/NewMain/workspace/server/runAllUnCoop/runAll.sh
-2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllUnCoop/runAll.sh
-3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllUnCoop/runAll.sh
+2. Run the following file on the MalwareTwo: /home/MalwareTwo/workspace/runAllUnCoop/runAll.sh
+3. Run the following file on the MalwareOne: /home/MalwareOne/workspace/runAllUnCoop/runAll.sh
 
 ## Running the cooperative and reactive approach:
 1. Run the following file on the server: /home/NewMain/workspace/server/runAllNormal/runAll.sh
-2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllNormaly/runAll.sh
-3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllNormaly/runAll.sh
+2. Run the following file on the MalwareTwo: /home/MalwareTwo/workspace/runAllNormaly/runAll.sh
+3. Run the following file on the MalwareOne: /home/MalwareOne/workspace/runAllNormaly/runAll.sh
 
 ## Running the cooperative and proactive approach:
 1. Run the following file on the server: /home/NewMain/workspace/server/runAllProActive/runAll.sh
-2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllProActive/runAll.sh
-3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllProActive/runAll.sh
+2. Run the following file on the MalwareTwo: /home/MalwareTwo/workspace/runAllProActive/runAll.sh
+3. Run the following file on the MalwareOne: /home/MalwareOne/workspace/runAllProActive/runAll.sh
 
 
 ## Clean everything with the killall.sh:
 After the runall.sh has been stopped, you should run the **killall.sh** in the same folder on every machine as the corresponding runall.sh. This will ensure that each script is properly terminated. This must be run with _sudo_. Examples for the cooperative and reactive environment:
-1. Run the following file on the server: /home/NewMain/workspace/server/runAllNormal/killAll.sh
-2. Run the following file on the VM2: /home/MalwareTwo/workspace/runAllNormaly/killAll.sh
-3. Run the following file on the VM1: /home/MalwareOne/workspace/runAllNormaly/killAll.sh
+1. Run the following file on the Server: /home/NewMain/workspace/server/runAllNormal/killAll.sh
+2. Run the following file on the MalwareTwo: /home/MalwareTwo/workspace/runAllNormaly/killAll.sh
+3. Run the following file on the MalwareOne: /home/MalwareOne/workspace/runAllNormaly/killAll.sh
 
 
