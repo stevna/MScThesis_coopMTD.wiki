@@ -1,6 +1,6 @@
 There are several ways to set up this project. You can either download the repository and use the appropriate files in your own virtual machines, or you can download my machines and include them in Oracle VM VirtualBox. The latter option is recommended as all dependencies such as Telnet etc. are already installed. The virtual machines can be downloaded from the following link
 
-https://drive.switch.ch/index.php/apps/files/?dir=/MScThesis_coopMTD_VMs&fileid=5742494099
+https://drive.switch.ch/index.php/s/tkmali2AI4RDTu6
 
 
 ## Installation
