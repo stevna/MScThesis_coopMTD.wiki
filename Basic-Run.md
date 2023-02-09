@@ -21,8 +21,8 @@ It is important to follow the order of the commands, as VM1 will automatically s
 
 ## Clean everything with the killall.sh:
 After the runall.sh has been stopped, you should run the **killall.sh** in the same folder on every machine as the corresponding runall.sh. This will ensure that each script is properly terminated. This must be run with _sudo_. Examples for the cooperative and reactive environment:
-1. Run the following file on the Server: /home/NewMain/workspace/server/runAllNormal/killAll.sh
-2. Run the following file on the MalwareTwo: /home/MalwareTwo/workspace/runAllNormaly/killAll.sh
-3. Run the following file on the MalwareOne: /home/MalwareOne/workspace/runAllNormaly/killAll.sh
+1. Run the following file on the Server: sudo /home/NewMain/workspace/server/runAllNormal/killAll.sh
+2. Run the following file on the MalwareTwo: sudo /home/MalwareTwo/workspace/runAllNormaly/killAll.sh
+3. Run the following file on the MalwareOne: sudo /home/MalwareOne/workspace/runAllNormaly/killAll.sh
 
 
