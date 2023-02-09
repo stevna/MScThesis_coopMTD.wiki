@@ -5,7 +5,7 @@ It is important to follow the order of the commands, as VM1 will automatically s
 
 ## Running the uncooperative and reactive approach:
 1. Run the following file on the server: /home/NewMain/workspace/server/runAllUnCoop/runAll.sh
-2. Run the following file on the MalwareTwo: /home/MalwareTwo/workspace/runAllUnCoop/runAll.sh
+2. Run the following file on the MalwareTwo: /home/MalwareTwo/workspace/runAllUnCooo/runAll.sh
 3. Run the following file on the MalwareOne: /home/MalwareOne/workspace/runAllUnCoop/runAll.sh
 
 ## Running the cooperative and reactive approach:
