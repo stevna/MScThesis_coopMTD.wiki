@@ -2,6 +2,8 @@ There are several ways to set up this project. You can either download the repos
 
 https://drive.switch.ch/index.php/s/tkmali2AI4RDTu6
 
+The password for all three machines is **123**.
+
 
 ## Installation
 1. Download Virtual Box (https://www.virtualbox.org/). Ideally, download version 6.1.38 and use a Windows host, as this is the case where the machines were created and the export and import were tested.
